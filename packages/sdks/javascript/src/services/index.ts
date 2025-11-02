@@ -1,6 +1,9 @@
 export * from './ActionService'
 export * from './ApiBaseService'
 export * from './ApplicationService'
+export * from './AwsCostService'
+export * from './CostCollectorService'
+export * from './CostMonitoringService'
 export * from './CredentialService'
 export * from './CronJobService'
 export * from './DaemonService'
@@ -28,3 +31,6 @@ export * from './TeamService'
 export * from './UserService'
 export * from './VariableService'
 export * from './VirtualHostService'
+
+// Cost tracking services factory (enhanced)
+export * from './CostServiceFactory'
